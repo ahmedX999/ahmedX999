@@ -33,7 +33,7 @@ Everything below is live. The source is private, so each project has a public
 <tr><td colspan="2"><a href="https://github.com/ahmedX999/zuryen-mail-showcase"><img src="cards/zuryen-mail-showcase.svg" alt="zuryen-mail-showcase" width="420"></a></td></tr>
 </table>
 
-### How they fit together
+## How they fit together
 
 ```mermaid
 flowchart LR
