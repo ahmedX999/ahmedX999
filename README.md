@@ -25,19 +25,6 @@ Everything below is live. The source is private, so each project has a public
 | **Rasma** | Multiplayer draw-and-guess where every player uses their own language | [Read more](https://github.com/ahmedX999/rasma-showcase) | [Play](https://games.zuryen.de/rasma/) |
 | **Zuryen Mail** | One email API for every Zuryen app: queueing, safe retries, delivery reports | [Read more](https://github.com/ahmedX999/zuryen-mail-showcase) | n/a (API) |
 
-## How they fit together
-
-```mermaid
-flowchart LR
-    Home["zuryen.de<br/>front page"] --> Scheduling
-    Home --> Lumio
-    Home --> Games["games.zuryen.de"]
-    Games --> Kalima
-    Games --> Rasma
-    Scheduling["Scheduling by Zuryen"] --> Mail
-    Lumio --> Mail["Zuryen Mail<br/>shared email API"]
-```
-
 ## Tech stack
 
 **Languages**
@@ -95,6 +82,19 @@ flowchart LR
 ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## How they fit together
+
+```mermaid
+flowchart LR
+    Home["zuryen.de<br/>front page"] --> Scheduling
+    Home --> Lumio
+    Home --> Games["games.zuryen.de"]
+    Games --> Kalima
+    Games --> Rasma
+    Scheduling["Scheduling by Zuryen"] --> Mail
+    Lumio --> Mail["Zuryen Mail<br/>shared email API"]
+```
 
 ## How I work
 
