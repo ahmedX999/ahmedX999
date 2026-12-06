@@ -25,6 +25,14 @@ Everything below is live. The source is private, so each project has a public
 | **Rasma** | Multiplayer draw-and-guess where every player uses their own language | [Read more](https://github.com/ahmedX999/rasma-showcase) | [Play](https://games.zuryen.de/rasma/) |
 | **Zuryen Mail** | One email API for every Zuryen app: queueing, safe retries, delivery reports | [Read more](https://github.com/ahmedX999/zuryen-mail-showcase) | n/a (API) |
 
+## Popular repositories
+
+<table>
+<tr><td><a href="https://github.com/ahmedX999/scheduling-by-zuryen-showcase"><img src="cards/scheduling-by-zuryen-showcase.svg" alt="scheduling-by-zuryen-showcase" width="420"></a></td><td><a href="https://github.com/ahmedX999/lumio-showcase"><img src="cards/lumio-showcase.svg" alt="lumio-showcase" width="420"></a></td></tr>
+<tr><td><a href="https://github.com/ahmedX999/kalima-showcase"><img src="cards/kalima-showcase.svg" alt="kalima-showcase" width="420"></a></td><td><a href="https://github.com/ahmedX999/rasma-showcase"><img src="cards/rasma-showcase.svg" alt="rasma-showcase" width="420"></a></td></tr>
+<tr><td colspan="2"><a href="https://github.com/ahmedX999/zuryen-mail-showcase"><img src="cards/zuryen-mail-showcase.svg" alt="zuryen-mail-showcase" width="420"></a></td></tr>
+</table>
+
 ### How they fit together
 
 ```mermaid
